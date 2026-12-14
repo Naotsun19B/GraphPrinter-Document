@@ -1,4 +1,4 @@
-![UE Version](https://img.shields.io/badge/Unreal%20Engine-4.27--5.8-0e1128?logo=unrealengine&logoColor=white)
+![UE Version](https://img.shields.io/badge/Unreal%20Engine-4.27--5.9-0e1128?logo=unrealengine&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![License: Fab Standard License (Fab EULA)](https://img.shields.io/badge/License-Fab%20Standard%20License%20%28Fab%20EULA%29-blue)](https://www.fab.com/eula)
 [![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/Naotsun_UE?style=social)](https://twitter.com/Naotsun_UE)
@@ -40,7 +40,7 @@ https://user-images.githubusercontent.com/51815450/177288939-0ad344d9-fe39-4e44-
 
 ## 動作環境
 
-対象バージョン : UE4.27 ～ 5.8  
+対象バージョン : UE4.27 ～ 5.9  
 対象プラットフォーム : Windows, Mac, Linux 
 
 ## インストール
@@ -148,6 +148,11 @@ Fabで配布されるパッケージは [Fab Standard License (Fab EULA)](https:
 [Naotsun](https://twitter.com/Naotsun_UE)
 
 ## 履歴
+
+- (2026/12/14) v3.3  
+  UE5.9に対応しました  
+  Anim Graphをキャプチャしようとした際に詳細パネルがキャプチャされる場合がある不具合を修正しました  
+  UE5.8以降のMac環境でのコンパイルエラーを修正しました  
 
 - (2026/06/19) v3.2  
   UE5.8に対応しました
